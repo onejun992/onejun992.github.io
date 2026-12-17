@@ -295,6 +295,30 @@ permalink: /practice/
   </div>
 </figure>
 
+<figure class="research-figure">
+  <img src="/assets/img/cosplay-07.jpg" alt="Cosplay practice: Jeanne d'Arc (Alter) — Oiran costume">
+  <figcaption>
+    <strong>Figure 8.</strong>
+    Visual exploration of character reinterpretation through traditional Japanese aesthetics and embodied cosplay practice within contemporary ACG culture. The chest contour reflects the practitioner's natural pectoral musculature rather than digital alteration.
+  </figcaption>
+  <div class="character-note">
+    <strong>Character referenced:</strong> Jeanne d'Arc (Alter) (from <em>Fate/Grand Order</em>)<br>
+    <strong>Costume referenced:</strong> Oiran costume<br>
+    <strong>キャラクター：</strong> ジャンヌ・ダルク〔オルタ〕（『Fate/Grand Order』）<br>
+    <strong>コスチューム：</strong> 花魁衣装
+  </div>
+  <div class="character-note">
+    <strong>Bilibili (Cosplay Practice):</strong><br>
+    <a href="https://www.bilibili.com/video/BV1EZCkz1ELn/" target="_blank" rel="noopener noreferrer">
+      https://www.bilibili.com/video/BV1EZCkz1ELn/
+    </a>
+  </div>
+</figure>
+
+<p style="color: #888; font-style: italic; margin-top: 20px;">
+  Ongoing cosplay practice — further research cases based on the practitioner's own cosplay activities will be documented.
+</p>
+
     <h3>Analytical Perspective</h3>
     <p style="max-width:600px; margin: 10px auto 0; font-size: 0.9em; line-height: 1.7;">
       Within Japanese “two-dimensional” (subcultural) and cosplay cultures, real-world gender is often de-emphasized or rendered secondary to character-based identification. As a result, cosplay practices are generally not constrained by the cosplayer’s biological or social gender. Grounded in a shared affection for Japanese ACG culture and a strong sense of fandom-based identification, cosplay participants frequently suspend their “three-dimensional” (real-world) identity markers and engage with one another primarily within the “two-dimensional” cultural imaginary. Through this process, cosplay contributes to the formation of distinctive <em>subcultural social networks (circle layers)</em>, in which mutual recognition is structured around characters, aesthetics, and shared cultural knowledge rather than real-world demographic attributes.
