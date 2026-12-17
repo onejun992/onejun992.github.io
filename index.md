@@ -1009,6 +1009,17 @@ Subsequently, when applying to transfer to the <strong>integrated master’s–d
 
     <strong>Oct 2026 — ComicQuest 5.0</strong><br>
     Participation in ComicQuest 5.0, the 5th comprehensive exhibition for anime art creation and doujin cultural exchange, in Shanghai, China.
+
+    <br><br>
+
+<strong>Nov 2026 — Zenless Zone Zero 2026 FES</strong><br>
+Participation in Zenless Zone Zero 2026 FES (Boo-tiful Dreams Carnival) in Hangzhou, Zhejiang, China, as part of ongoing engagement with ACG and fan cultures.
+
+<br><br>
+
+<em style="color: #888;">
+  Ongoing cultural practice — further activities to be documented.
+</em>
   </p>
 
 </div>
