@@ -1,4 +1,4 @@
-<img width="1962" height="786" alt="image" src="https://github.com/user-attachments/assets/2c6b3bff-d3b4-42e2-9bc7-a3a1421685f2" />---
+---
 layout: page
 title: Practice-based Research
 permalink: /practice/
@@ -294,30 +294,6 @@ permalink: /practice/
     </a>
   </div>
 </figure>
-
-<figure class="research-figure">
-  <img src="/assets/img/cosplay-07.jpg" alt="Cosplay practice: Jeanne d'Arc (Alter) — Oiran costume">
-  <figcaption>
-    <strong>Figure 8.</strong>
-    Visual exploration of character reinterpretation through traditional Japanese aesthetics and embodied cosplay practice within contemporary ACG culture. The chest contour reflects the practitioner's natural pectoral musculature rather than digital alteration.
-  </figcaption>
-  <div class="character-note">
-    <strong>Character referenced:</strong> Jeanne d'Arc (Alter) (from <em>Fate/Grand Order</em>)<br>
-    <strong>Costume referenced:</strong> Oiran costume<br>
-    <strong>キャラクター：</strong> ジャンヌ・ダルク〔オルタ〕（『Fate/Grand Order』）<br>
-    <strong>コスチューム：</strong> 花魁衣装
-  </div>
-  <div class="character-note">
-    <strong>Bilibili (Cosplay Practice):</strong><br>
-    <a href="https://www.bilibili.com/video/BV1EZCkz1ELn/" target="_blank" rel="noopener noreferrer">
-      https://www.bilibili.com/video/BV1EZCkz1ELn/
-    </a>
-  </div>
-</figure>
-
-<p style="color: #888; font-style: italic; margin-top: 20px;">
-  Ongoing cosplay practice — further research cases based on the practitioner's own cosplay activities will be documented.
-</p>
 
     <h3>Analytical Perspective</h3>
     <p style="max-width:600px; margin: 10px auto 0; font-size: 0.9em; line-height: 1.7;">
